@@ -6,7 +6,7 @@
 
 SurfaceLens classifies grayscale hot-rolled steel images into six known surface defect categories. It compares four trained convolutional neural networks, provides evaluation evidence on a fixed held-out test split, and exposes single-image and batch inference through a local web dashboard.
 
-[Project report (PDF)](docs/SurfaceLens_Project_Report.pdf) · [GitHub upload guide](docs/GITHUB_UPLOAD_GUIDE.md) · [Model card](docs/MODEL_CARD.md)
+[Project report (PDF)](docs/project_report.pdf)
 
 ## Features
 
