@@ -186,8 +186,6 @@ industrial_surface_defect/
 └── render.yaml                  # Optional deployment blueprint
 ```
 
-The `artifacts/` root also holds metadata, metric JSON, training history CSV, demo index, plots and test evidence; retain these. Git LFS handles PyTorch `.pt` checkpoints. Do not commit the raw dataset, virtual environments, local inspection database or generated MLflow store. See the [cleanup guide](docs/GITHUB_UPLOAD_GUIDE.md) for the exact rules.
-
 ## Limitations and future work
 
 Only six known defect classes are modeled: there is no healthy/normal class, unknown-defect rejection, bounding-box detection or calibrated confidence. The 65% review threshold is a heuristic. Exact duplicate filtering does not guarantee separation of visually similar or same-production-batch images. Independent factory data, batch-grouped splitting, calibrated uncertainty and normal/unknown classes are needed before production deployment. Grad-CAM is supporting visual evidence, not a verified defect mask. This is an educational benchmark and not a validated industrial safety system.
