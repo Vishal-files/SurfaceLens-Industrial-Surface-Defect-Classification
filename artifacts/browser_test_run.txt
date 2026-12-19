@@ -1,0 +1,10 @@
+Local Chromium browser test (development environment)
+- Loaded the live dashboard and four evaluated model options.
+- Switched to ResNet50, selected a real held-out sample, ran inference with Grad-CAM.
+- Predicted Crazing, 99.90% model confidence.
+- Uploaded two real held-out images as a batch: 2 of 2 classified.
+- Confirmed three local history records after the single and batch inspections.
+- Verified mobile viewport (390px) had no horizontal document overflow.
+- No browser JavaScript page errors.
+- Dashboard screenshot: dashboard_demo.png.
+The screenshot contains only the provided benchmark images and project-generated test records, not user personal data.

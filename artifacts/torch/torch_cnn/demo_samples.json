@@ -1,0 +1,62 @@
+[
+  {
+    "file": "sample_01.png",
+    "true_label": "Crazing",
+    "source": "NEU-DET/train/images/crazing/crazing_47.jpg"
+  },
+  {
+    "file": "sample_02.png",
+    "true_label": "Crazing",
+    "source": "NEU-DET/train/images/crazing/crazing_138.jpg"
+  },
+  {
+    "file": "sample_03.png",
+    "true_label": "Inclusion",
+    "source": "NEU-DET/train/images/inclusion/inclusion_113.jpg"
+  },
+  {
+    "file": "sample_04.png",
+    "true_label": "Inclusion",
+    "source": "NEU-DET/train/images/inclusion/inclusion_165.jpg"
+  },
+  {
+    "file": "sample_05.png",
+    "true_label": "Patches",
+    "source": "NEU-DET/validation/images/patches/patches_259.jpg"
+  },
+  {
+    "file": "sample_06.png",
+    "true_label": "Patches",
+    "source": "NEU-DET/train/images/patches/patches_76.jpg"
+  },
+  {
+    "file": "sample_07.png",
+    "true_label": "Pitted surface",
+    "source": "NEU-DET/train/images/pitted_surface/pitted_surface_118.jpg"
+  },
+  {
+    "file": "sample_08.png",
+    "true_label": "Pitted surface",
+    "source": "NEU-DET/validation/images/pitted_surface/pitted_surface_299.jpg"
+  },
+  {
+    "file": "sample_09.png",
+    "true_label": "Rolled-in scale",
+    "source": "NEU-DET/train/images/rolled-in_scale/rolled-in_scale_240.jpg"
+  },
+  {
+    "file": "sample_10.png",
+    "true_label": "Rolled-in scale",
+    "source": "NEU-DET/validation/images/rolled-in_scale/rolled-in_scale_256.jpg"
+  },
+  {
+    "file": "sample_11.png",
+    "true_label": "Scratches",
+    "source": "NEU-DET/train/images/scratches/scratches_149.jpg"
+  },
+  {
+    "file": "sample_12.png",
+    "true_label": "Scratches",
+    "source": "NEU-DET/train/images/scratches/scratches_205.jpg"
+  }
+]

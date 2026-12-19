@@ -1,0 +1,4 @@
+trial,model,lr,batch_size,dropout,optimizer,image_size,epochs,best_validation_accuracy
+trial_01,PyTorch CNN,0.001,32,0.2,adamw,64,3,0.8333333333333334
+trial_02,PyTorch CNN,0.001,32,0.2,adam,64,3,0.8296296296296296
+trial_03,PyTorch CNN,0.01,64,0.3,sgd,64,3,0.6259259259259259

@@ -1,0 +1,65 @@
+{
+  "experiment": "SurfaceLens",
+  "runs": [
+    {
+      "label": "SurfaceCNN (NumPy)",
+      "mlflow_run_id": "00483df790664db384a7f3bdf07e4096",
+      "checkpoint_sha256": "b50120a857d0c947964cd8b5800389018721efc221b45b724a6d86f036be4b1c",
+      "evaluated": true
+    },
+    {
+      "label": "PyTorch CNN",
+      "mlflow_run_id": "78006c67aa7a416fa6201340eb9dbb57",
+      "checkpoint_sha256": "83f9d912efc0c224bb518253f71c57c282a72ca44793d020bff02d1b73e6218a",
+      "evaluated": true
+    },
+    {
+      "label": "ResNet50",
+      "mlflow_run_id": "3110137c9bd3415381bca7a4ac00e9c6",
+      "checkpoint_sha256": "3c89e87db0c786ea6829357ac03cf31004ec57b016f435e938b9a7f2cd558fd4",
+      "evaluated": true
+    },
+    {
+      "label": "EfficientNetB0",
+      "mlflow_run_id": "68443a4537724930808814cdc8962688",
+      "checkpoint_sha256": "e3299dbf7f22fb5a1fab37a75a9730081774ee713f85542efc6fc2210421af98",
+      "evaluated": true
+    },
+    {
+      "label": "tuning_numpy/lr_0.0005_batch_32",
+      "mlflow_run_id": "783a9e60a44e4cb5bd0b07bd6701a993",
+      "checkpoint_sha256": "28f3940ac827fcaa007ea95918b1d7a58a4a2710823ab6f93608a3067f351067",
+      "evaluated": false
+    },
+    {
+      "label": "tuning_numpy/lr_0.001_batch_32",
+      "mlflow_run_id": "8e87c1bfdf514f6ca1b219a7262d607f",
+      "checkpoint_sha256": "e72836303f014b791b89cede10f016abcbd484b3cb29ee1fe171a1efad80c5bd",
+      "evaluated": false
+    },
+    {
+      "label": "tuning_numpy/lr_0.003_batch_32",
+      "mlflow_run_id": "0848832b48cd4de78f4d6e193964c72b",
+      "checkpoint_sha256": "461e49a0969d107d03f63db1d9939dd75583590906f662a49f737b8e37deb112",
+      "evaluated": false
+    },
+    {
+      "label": "tuning_torch/trial_01",
+      "mlflow_run_id": "22abc1287cc84b19aacad930b12da2a0",
+      "checkpoint_sha256": "33abf8d4a86c27d35c8511ae7b42ba36ef7f1f95ac67ee8650ab6be2f1c26a5a",
+      "evaluated": false
+    },
+    {
+      "label": "tuning_torch/trial_02",
+      "mlflow_run_id": "737e70d94b6d442e9934ddc7e9fc9921",
+      "checkpoint_sha256": "efe87a17304839f07a2fecc8c7827927780ea25df4c46033576fdd51be234842",
+      "evaluated": false
+    },
+    {
+      "label": "tuning_torch/trial_03",
+      "mlflow_run_id": "11e7ef47d41d48b3933a939331acb033",
+      "checkpoint_sha256": "76bbc60ab2dfef6ef9fcadac50dd4c9c87625811af8061f7978066eea2acd5e4",
+      "evaluated": false
+    }
+  ]
+}

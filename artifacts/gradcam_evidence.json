@@ -1,0 +1,146 @@
+[
+  {
+    "file": "sample_01.png",
+    "true_label": "Crazing",
+    "model": "SurfaceCNN (NumPy)",
+    "predicted_class": "Crazing",
+    "confidence": 0.9901193380355835,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      4,
+      4
+    ]
+  },
+  {
+    "file": "sample_01.png",
+    "true_label": "Crazing",
+    "model": "PyTorch CNN",
+    "predicted_class": "Crazing",
+    "confidence": 0.9886515140533447,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      4,
+      4
+    ]
+  },
+  {
+    "file": "sample_01.png",
+    "true_label": "Crazing",
+    "model": "ResNet50",
+    "predicted_class": "Crazing",
+    "confidence": 0.9989907145500183,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      3,
+      3
+    ]
+  },
+  {
+    "file": "sample_01.png",
+    "true_label": "Crazing",
+    "model": "EfficientNetB0",
+    "predicted_class": "Crazing",
+    "confidence": 0.9973836541175842,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      3,
+      3
+    ]
+  },
+  {
+    "file": "sample_03.png",
+    "true_label": "Inclusion",
+    "model": "SurfaceCNN (NumPy)",
+    "predicted_class": "Inclusion",
+    "confidence": 0.9685404300689697,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      4,
+      4
+    ]
+  },
+  {
+    "file": "sample_03.png",
+    "true_label": "Inclusion",
+    "model": "PyTorch CNN",
+    "predicted_class": "Inclusion",
+    "confidence": 0.9420164227485657,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      4,
+      4
+    ]
+  },
+  {
+    "file": "sample_03.png",
+    "true_label": "Inclusion",
+    "model": "ResNet50",
+    "predicted_class": "Inclusion",
+    "confidence": 0.9998136162757874,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      3,
+      3
+    ]
+  },
+  {
+    "file": "sample_03.png",
+    "true_label": "Inclusion",
+    "model": "EfficientNetB0",
+    "predicted_class": "Inclusion",
+    "confidence": 0.999536395072937,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      3,
+      3
+    ]
+  },
+  {
+    "file": "sample_05.png",
+    "true_label": "Patches",
+    "model": "SurfaceCNN (NumPy)",
+    "predicted_class": "Patches",
+    "confidence": 0.9998127818107605,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      4,
+      4
+    ]
+  },
+  {
+    "file": "sample_05.png",
+    "true_label": "Patches",
+    "model": "PyTorch CNN",
+    "predicted_class": "Patches",
+    "confidence": 0.9967575669288635,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      4,
+      4
+    ]
+  },
+  {
+    "file": "sample_05.png",
+    "true_label": "Patches",
+    "model": "ResNet50",
+    "predicted_class": "Patches",
+    "confidence": 0.9998244643211365,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      3,
+      3
+    ]
+  },
+  {
+    "file": "sample_05.png",
+    "true_label": "Patches",
+    "model": "EfficientNetB0",
+    "predicted_class": "Patches",
+    "confidence": 0.9932896494865417,
+    "positive_activation": true,
+    "heatmap_resolution": [
+      3,
+      3
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "selection_metric": "validation_accuracy",
+  "test_set_used": false,
+  "manifest_sha256": "fa0d73192c1760e9cde4ff50c58041e937e4ce9e54cb682696eca2efea30f76c",
+  "trials": [
+    {
+      "trial": "lr_0.003_batch_32",
+      "learning_rate": 0.003,
+      "batch_size": 32,
+      "epochs": 5,
+      "best_epoch": 5,
+      "validation_accuracy": 0.8814814814814815,
+      "elapsed_seconds": 17.1
+    },
+    {
+      "trial": "lr_0.001_batch_32",
+      "learning_rate": 0.001,
+      "batch_size": 32,
+      "epochs": 5,
+      "best_epoch": 5,
+      "validation_accuracy": 0.8518518518518519,
+      "elapsed_seconds": 21.2
+    },
+    {
+      "trial": "lr_0.0005_batch_32",
+      "learning_rate": 0.0005,
+      "batch_size": 32,
+      "epochs": 5,
+      "best_epoch": 5,
+      "validation_accuracy": 0.8407407407407408,
+      "elapsed_seconds": 38.9
+    }
+  ],
+  "best_trial": {
+    "trial": "lr_0.003_batch_32",
+    "learning_rate": 0.003,
+    "batch_size": 32,
+    "epochs": 5,
+    "best_epoch": 5,
+    "validation_accuracy": 0.8814814814814815,
+    "elapsed_seconds": 17.1
+  }
+}

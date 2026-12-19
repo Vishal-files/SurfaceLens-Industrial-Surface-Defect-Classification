@@ -1,0 +1,50 @@
+{
+  "selection_metric": "validation_accuracy",
+  "test_set_used": false,
+  "trials": [
+    {
+      "trial": "trial_01",
+      "model": "PyTorch CNN",
+      "lr": 0.001,
+      "batch_size": 32,
+      "dropout": 0.2,
+      "optimizer": "adamw",
+      "image_size": 64,
+      "epochs": 3,
+      "best_validation_accuracy": 0.8333333333333334
+    },
+    {
+      "trial": "trial_02",
+      "model": "PyTorch CNN",
+      "lr": 0.001,
+      "batch_size": 32,
+      "dropout": 0.2,
+      "optimizer": "adam",
+      "image_size": 64,
+      "epochs": 3,
+      "best_validation_accuracy": 0.8296296296296296
+    },
+    {
+      "trial": "trial_03",
+      "model": "PyTorch CNN",
+      "lr": 0.01,
+      "batch_size": 64,
+      "dropout": 0.3,
+      "optimizer": "sgd",
+      "image_size": 64,
+      "epochs": 3,
+      "best_validation_accuracy": 0.6259259259259259
+    }
+  ],
+  "best_trial": {
+    "trial": "trial_01",
+    "model": "PyTorch CNN",
+    "lr": 0.001,
+    "batch_size": 32,
+    "dropout": 0.2,
+    "optimizer": "adamw",
+    "image_size": 64,
+    "epochs": 3,
+    "best_validation_accuracy": 0.8333333333333334
+  }
+}

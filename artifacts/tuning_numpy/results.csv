@@ -1,0 +1,4 @@
+trial,learning_rate,batch_size,epochs,best_epoch,validation_accuracy,elapsed_seconds
+lr_0.003_batch_32,0.003,32,5,5,0.8814814814814815,17.1
+lr_0.001_batch_32,0.001,32,5,5,0.8518518518518519,21.2
+lr_0.0005_batch_32,0.0005,32,5,5,0.8407407407407408,38.9

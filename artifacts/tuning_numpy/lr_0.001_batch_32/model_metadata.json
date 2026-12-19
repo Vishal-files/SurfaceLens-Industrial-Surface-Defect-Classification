@@ -1,0 +1,26 @@
+{
+  "model": "SurfaceCNN",
+  "classes": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "image_size": 64,
+  "framework": "NumPy (from scratch)",
+  "seed": 42,
+  "parameters": 133974,
+  "training_images": 1259,
+  "validation_images": 270,
+  "best_epoch": 5,
+  "best_validation_accuracy": 0.8518518518518519,
+  "epochs_requested": 5,
+  "epochs_completed": 5,
+  "batch_size": 32,
+  "initial_learning_rate": 0.001,
+  "patience": 7,
+  "manifest_sha256": "fa0d73192c1760e9cde4ff50c58041e937e4ce9e54cb682696eca2efea30f76c",
+  "elapsed_seconds": 21.2
+}

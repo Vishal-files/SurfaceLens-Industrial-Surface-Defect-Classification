@@ -1,0 +1,19 @@
+test_batch_history_and_exports (test_advanced.AdvancedTests.test_batch_history_and_exports) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+ok
+test_numpy_gradcam_matches_inference (test_advanced.AdvancedTests.test_numpy_gradcam_matches_inference) ... ok
+test_torch_checkpoints_gradcam_and_api (test_advanced.AdvancedTests.test_torch_checkpoints_gradcam_and_api) ... ok
+test_torch_trainable_model (test_advanced.AdvancedTests.test_torch_trainable_model) ... ok
+test_validation_only_tuning (test_advanced.AdvancedTests.test_validation_only_tuning) ... ok
+test_versioned_comparison (test_advanced.AdvancedTests.test_versioned_comparison) ... ok
+test_api (test_project.ProjectTests.test_api) ... ok
+test_checkpoint_and_prediction (test_project.ProjectTests.test_checkpoint_and_prediction) ... ok
+test_conv_numerical_gradient (test_project.ProjectTests.test_conv_numerical_gradient) ... ok
+test_metrics_consistency (test_project.ProjectTests.test_metrics_consistency) ... ok
+test_preprocessing (test_project.ProjectTests.test_preprocessing) ... ok
+test_split_integrity (test_project.ProjectTests.test_split_integrity) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 12.128s
+
+OK

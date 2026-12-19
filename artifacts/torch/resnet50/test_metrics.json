@@ -1,0 +1,125 @@
+{
+  "model": "ResNet50",
+  "architecture": "resnet50",
+  "pretrained": true,
+  "checkpoint_epoch": 15,
+  "test_images": 270,
+  "accuracy": 0.9888888888888889,
+  "macro_f1": 0.9888847717987924,
+  "macro_precision": 0.9892846130126426,
+  "macro_recall": 0.9888888888888889,
+  "cross_entropy": 0.02379068028260611,
+  "correct": 267,
+  "incorrect": 3,
+  "test_inference_seconds": 13.329,
+  "classification_report": {
+    "Crazing": {
+      "precision": 0.9782608695652174,
+      "recall": 1.0,
+      "f1-score": 0.989010989010989,
+      "support": 45.0
+    },
+    "Inclusion": {
+      "precision": 0.9574468085106383,
+      "recall": 1.0,
+      "f1-score": 0.9782608695652174,
+      "support": 45.0
+    },
+    "Patches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 45.0
+    },
+    "Pitted surface": {
+      "precision": 1.0,
+      "recall": 0.9777777777777777,
+      "f1-score": 0.9887640449438202,
+      "support": 45.0
+    },
+    "Rolled-in scale": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 45.0
+    },
+    "Scratches": {
+      "precision": 1.0,
+      "recall": 0.9555555555555556,
+      "f1-score": 0.9772727272727273,
+      "support": 45.0
+    },
+    "accuracy": 0.9888888888888889,
+    "macro avg": {
+      "precision": 0.9892846130126426,
+      "recall": 0.9888888888888889,
+      "f1-score": 0.9888847717987924,
+      "support": 270.0
+    },
+    "weighted avg": {
+      "precision": 0.9892846130126427,
+      "recall": 0.9888888888888889,
+      "f1-score": 0.9888847717987923,
+      "support": 270.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      45,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      45,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      45,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      44,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      45,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      43
+    ]
+  ],
+  "class_names": [
+    "Crazing",
+    "Inclusion",
+    "Patches",
+    "Pitted surface",
+    "Rolled-in scale",
+    "Scratches"
+  ],
+  "manifest_sha256": "fa0d73192c1760e9cde4ff50c58041e937e4ce9e54cb682696eca2efea30f76c"
+}

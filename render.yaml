@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: surfacelens-dl05
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/info
+    envVars:
+      - key: SURFACELENS_HISTORY
+        value: "0"
+      - key: TORCH_THREADS
+        value: "2"

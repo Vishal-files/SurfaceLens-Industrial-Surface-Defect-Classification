@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "strategy": "pooled, class-stratified 70/15/15",
+  "images_scanned": 1800,
+  "unique_images": 1799,
+  "duplicates_removed": 1,
+  "duplicate_records": [
+    {
+      "path": "NEU-DET/train/images/patches/patches_105.jpg",
+      "duplicate_of": "NEU-DET/train/images/patches/patches_101.jpg"
+    }
+  ],
+  "class_counts": {
+    "train": {
+      "pitted_surface": 210,
+      "patches": 209,
+      "scratches": 210,
+      "rolled-in_scale": 210,
+      "inclusion": 210,
+      "crazing": 210
+    },
+    "validation": {
+      "crazing": 45,
+      "inclusion": 45,
+      "rolled-in_scale": 45,
+      "scratches": 45,
+      "patches": 45,
+      "pitted_surface": 45
+    },
+    "test": {
+      "patches": 45,
+      "scratches": 45,
+      "rolled-in_scale": 45,
+      "pitted_surface": 45,
+      "inclusion": 45,
+      "crazing": 45
+    }
+  },
+  "split_totals": {
+    "train": 1259,
+    "validation": 270,
+    "test": 270
+  },
+  "manifest_sha256": "fa0d73192c1760e9cde4ff50c58041e937e4ce9e54cb682696eca2efea30f76c"
+}

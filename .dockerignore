@@ -1,0 +1,12 @@
+.git
+.venv
+**/__pycache__
+data/raw
+artifacts/mlruns
+artifacts/tuning_numpy/*/
+artifacts/tuning_torch/*/
+artifacts/inspection_history.sqlite3*
+docs
+notebooks
+tests
+*.zip

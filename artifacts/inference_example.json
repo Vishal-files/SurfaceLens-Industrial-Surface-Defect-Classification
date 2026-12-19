@@ -1,0 +1,34 @@
+{
+  "predicted_class": "Crazing",
+  "class_id": "crazing",
+  "description": "A network of fine cracks on the material surface.",
+  "confidence": 0.9901193380355835,
+  "low_confidence": false,
+  "probabilities": [
+    {
+      "class": "Crazing",
+      "probability": 0.9901193380355835
+    },
+    {
+      "class": "Pitted surface",
+      "probability": 0.0094442842528224
+    },
+    {
+      "class": "Rolled-in scale",
+      "probability": 0.00021703547099605203
+    },
+    {
+      "class": "Patches",
+      "probability": 0.00021685256797354668
+    },
+    {
+      "class": "Scratches",
+      "probability": 2.3240070277097402e-06
+    },
+    {
+      "class": "Inclusion",
+      "probability": 9.681007639983363e-08
+    }
+  ],
+  "notice": "Closed-set benchmark prediction; confidence is not calibrated probability of correctness."
+}

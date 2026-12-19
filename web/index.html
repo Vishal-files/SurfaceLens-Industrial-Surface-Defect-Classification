@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1924"><title>SurfaceLens | Steel defect inspection</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header><div class="brand"><div class="logo" aria-hidden="true">S</div><div><strong>SurfaceLens</strong><span>Industrial inspection</span></div></div><span id="model-status" class="status">Loading models…</span></header>
+<main>
+  <section class="hero"><div><span class="eyebrow">DL-05 · NEU surface defects</span><h1>Steel surface inspection</h1><p>Classify defects, compare neural networks and inspect the regions that influence each prediction.</p></div><div class="hero-detail"><span>Active model</span><strong id="active-model">SurfaceCNN</strong><small id="model-detail">Loading weights</small></div></section>
+  <div class="model-control"><label for="model">Inference model</label><select id="model" disabled><option>Loading…</option></select><small id="model-note">Training status and test metrics reflect saved experiments.</small></div>
+  <div class="metrics" aria-label="Selected model held-out test metrics"><div><span>Test accuracy</span><strong id="accuracy">—</strong></div><div><span>Macro F1</span><strong id="f1">—</strong></div><div><span>Test images</span><strong id="count">—</strong></div><div><span>Defect classes</span><strong>6</strong></div></div>
+  <section class="inspection">
+    <article class="panel input-panel"><div class="head"><h2>Inspect an image</h2><span class="muted">Maximum 10 MB</span></div>
+      <label class="upload" id="drop" for="upload"><input id="upload" type="file" accept="image/*"><span class="upload-symbol">↑</span><strong>Choose an image or drag it here</strong><small>JPG · PNG · BMP · WEBP</small></label>
+      <div class="preview"><img id="preview" alt="Selected steel surface image" hidden><div id="empty-preview">Image preview</div><span id="filename"></span></div>
+      <div class="sample-control"><label for="samples">Try a held-out test image</label><select id="samples"><option value="">Select a sample</option></select><small id="ground-truth"></small></div>
+      <label class="checkline"><input id="explain" type="checkbox" checked> Generate Grad-CAM explanation</label>
+      <button id="predict" class="primary" disabled>Run defect classification</button><p id="error" role="alert"></p>
+    </article>
+    <article class="panel output-panel"><div class="head"><h2>Prediction result</h2><span id="latency" class="muted">Model output</span></div>
+      <div id="prediction" class="prediction" aria-live="polite"><span class="muted">Select an image to begin.</span></div><div id="probabilities"></div>
+      <div id="explanation" class="explanation" hidden><h3>Grad-CAM</h3><img id="heatmap" alt="Class-activation heatmap over the selected surface"><p id="cam-note" class="note"></p></div>
+      <p class="note">Six known defect categories only. Scores are not calibrated; this benchmark model is not validated for normal surfaces or production safety decisions.</p>
+    </article>
+  </section>
+  <section class="panel section"><div class="head"><div><h2>Batch inspection</h2><p class="sub">Classify up to 10 images in a single request.</p></div><label class="secondary file-button"><input id="batch-upload" type="file" accept="image/*" multiple>Choose images</label></div>
+    <p id="batch-files" class="muted">No images selected.</p><button id="batch-run" class="secondary" disabled>Inspect batch</button> <button id="batch-export" class="secondary" disabled>Download batch CSV</button>
+    <p id="batch-status" class="muted" aria-live="polite"></p><div class="table-scroll"><table><thead><tr><th>Image</th><th>Prediction</th><th>Confidence</th><th>Inference</th><th>Status</th></tr></thead><tbody id="batch-body"></tbody></table></div></section>
+  <section class="panel section"><div class="head"><div><h2>Inspection history</h2><p class="sub">Local records of predictions. Images are not stored.</p></div><div class="actions"><a class="secondary" href="/api/history.csv">Download CSV</a><button id="clear-history" class="secondary">Clear</button></div></div>
+    <div class="history-layout"><div><div class="history-metrics"><div><span>Inspections</span><strong id="history-total">0</strong></div><div><span>Review recommended</span><strong id="history-low">0</strong></div></div><h3>Predicted defects</h3><div id="distribution"></div></div>
+      <div class="table-scroll"><table><thead><tr><th>Image</th><th>Model</th><th>Defect</th><th>Confidence</th><th>Time (UTC)</th></tr></thead><tbody id="history-body"></tbody></table></div></div><p id="history-note" class="muted"></p>
+  </section>
+  <section class="panel section"><div class="head"><div><h2>Model comparison</h2><p class="sub">Measured on the same held-out test split. Blank scores indicate a model has not been evaluated.</p></div><a class="secondary" href="/api/comparison/model_comparison.csv">CSV</a></div><div class="table-scroll"><table><thead><tr><th>Model</th><th>ImageNet</th><th>Validation</th><th>Test accuracy</th><th>Macro F1</th><th>Training time</th></tr></thead><tbody id="compare-body"></tbody></table></div>
+    <div class="evidence-grid compare-plots"><a href="/api/comparison/model_comparison.png" target="_blank"><img src="/api/comparison/model_comparison.png" alt="Comparison of completed model accuracy and F1"><strong>Model test results</strong></a><a href="/api/tuning/validation_comparison.png" target="_blank"><img src="/api/tuning/validation_comparison.png" alt="Validation-only learning rate tuning comparison"><strong>Hyperparameter sweep</strong></a></div>
+  </section>
+  <section class="evidence"><div class="head"><div><h2>Selected model evidence</h2><p class="sub">Plots generated from real training and evaluation runs.</p></div><a id="metrics-link" href="/api/evidence/test_metrics.json" target="_blank">Metrics JSON</a></div>
+    <div class="evidence-grid" id="evidence-grid"></div>
+  </section>
+</main>
+<footer>SurfaceLens · Academic deep learning project · <a href="/docs" target="_blank">API documentation</a></footer><script src="/app.js"></script></body></html>
