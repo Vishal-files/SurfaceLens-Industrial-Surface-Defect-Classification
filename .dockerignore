@@ -1,12 +1,36 @@
+# Git
 .git
+
+# Python environments and cache
 .venv
+venv
 **/__pycache__
+**/*.py[cod]
+.pytest_cache
+
+# Environment variables
+.env
+.env.*
+
+# System and editor files
+.DS_Store
+.vscode
+.idea
+
+# Dataset
 data/raw
+
+# Generated experiment storage
 artifacts/mlruns
+artifacts/mlartifacts
 artifacts/tuning_numpy/*/
 artifacts/tuning_torch/*/
 artifacts/inspection_history.sqlite3*
+
+# Documentation and development files
 docs
 notebooks
 tests
+
+# Archives
 *.zip
